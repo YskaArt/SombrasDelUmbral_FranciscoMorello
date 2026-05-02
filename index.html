@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Sombras del Umbral</title>
+  <meta name="description" content="Prototipo base mobile-first de Sombras del Umbral.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <h1 class="game-title">Sombras del Umbral</h1>
+      <p class="subtitle">Puzzle arcano inspirado en Peggle</p>
+    </header>
+
+    <main class="main-content">
+      <section id="start-menu" class="panel menu-panel" aria-label="Menú principal">
+        <h2 class="menu-logo">Sombras del Umbral</h2>
+        <p class="menu-tagline">La corrupción se extiende. Iniciá la purga del Nivel 1.</p>
+
+        <div class="menu-actions">
+          <button id="play-btn" type="button">Play (Nivel 1)</button>
+          <button id="settings-btn" type="button" aria-expanded="false" aria-controls="options-panel">
+            Configuración
+          </button>
+        </div>
+      </section>
+
+      <section id="options-panel" class="panel options-panel" aria-label="Opciones" hidden>
+        <h2>Configuración</h2>
+        <div class="option-row">
+          <span id="music-status">Música: ON</span>
+          <button id="music-toggle-btn" type="button">Cambiar</button>
+        </div>
+        <div class="option-row">
+          <span id="sfx-status">Efectos: ON</span>
+          <button id="sfx-toggle-btn" type="button">Cambiar</button>
+        </div>
+      </section>
+
+      <section id="game-container" class="panel game-panel" aria-label="Área de juego" hidden>
+        <h2>Nivel 1 (prototipo)</h2>
+        <canvas id="game-canvas" width="360" height="640" aria-label="Tablero principal del juego"></canvas>
+        <div class="game-actions">
+          <button id="reset-btn" type="button">Reiniciar nivel</button>
+          <button id="next-play-btn" type="button" disabled>Play</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
